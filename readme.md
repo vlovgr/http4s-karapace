@@ -1,3 +1,6 @@
+> [!WARNING]
+> This project is no longer maintained. Consider using [http4s-schema-registry](https://github.com/http4s/http4s-schema-registry) instead.
+
 # :turtle: http4s-karapace
 
 Provides an [http4s](https://http4s.org) client for the [Karapace](https://www.karapace.io) schema registry.
